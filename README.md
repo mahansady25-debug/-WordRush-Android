@@ -1,1 +1,1 @@
-# -WordRush-Android
+# -WordyRush-Android
